@@ -1,0 +1,18 @@
+target/
+.idea/
+*.log
+*.iml
+
+### Maven ###
+**/mvnw
+**/mvnw.cmd
+**/.mvn/
+
+### Spring Boot ###
+*.jar
+*.war
+
+### Sistema operacional ###
+.DS_Store
+Thumbs.db
+
